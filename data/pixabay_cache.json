@@ -949,6 +949,25 @@
       "keyword": "deep life",
       "stage": "S3",
       "duration_actual": 26.52
+    },
+    {
+      "id": 252434,
+      "url": "https://pixabay.com/videos/id-252434/",
+      "pageURL": "https://pixabay.com/videos/id-252434/",
+      "photographer": "McPix22",
+      "user": "McPix22",
+      "description": "river, water, rocks, waterfall, nature, scenery, environment",
+      "tags": "river, water, rocks, waterfall, nature, scenery, environment",
+      "type": "film",
+      "duration_meta": 36,
+      "file_url": "https://cdn.pixabay.com/video/2025/01/13/252434_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "nature scenery",
+      "stage": "S1",
+      "duration_actual": 36.036
     }
   ]
 }
