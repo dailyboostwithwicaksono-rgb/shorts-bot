@@ -1139,6 +1139,25 @@
       "keyword": "lonely",
       "stage": "S1",
       "duration_actual": 49.92
+    },
+    {
+      "id": 46989,
+      "url": "https://pixabay.com/videos/id-46989/",
+      "pageURL": "https://pixabay.com/videos/id-46989/",
+      "photographer": "NickyPe",
+      "user": "NickyPe",
+      "description": "coffee, hot drink, coffee pot, enjoyment, drink, coffee enjoyment, caffeine, motivation, coffee break, espresso, machine, coffee machine",
+      "tags": "coffee, hot drink, coffee pot, enjoyment, drink, coffee enjoyment, caffeine, motivation, coffee break, espresso, machine, coffee machine",
+      "type": "film",
+      "duration_meta": 35,
+      "file_url": "https://cdn.pixabay.com/video/2020/08/12/46989-449623829_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "motivational",
+      "stage": "S1",
+      "duration_actual": 34.538
     }
   ]
 }
