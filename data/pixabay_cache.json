@@ -1101,6 +1101,25 @@
       "keyword": "courage growing",
       "stage": "S1",
       "duration_actual": 24.553
+    },
+    {
+      "id": 192649,
+      "url": "https://pixabay.com/videos/id-192649/",
+      "pageURL": "https://pixabay.com/videos/id-192649/",
+      "photographer": "agentluca",
+      "user": "agentluca",
+      "description": "nature, trees, forest, snow, aerial view, winter, hill, landscape, winter landscape, white",
+      "tags": "nature, trees, forest, snow, aerial view, winter, hill, landscape, winter landscape, white",
+      "type": "film",
+      "duration_meta": 28,
+      "file_url": "https://cdn.pixabay.com/video/2023/12/09/192649-892970391_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "indo landscape",
+      "stage": "S1",
+      "duration_actual": 28.053
     }
   ]
 }
