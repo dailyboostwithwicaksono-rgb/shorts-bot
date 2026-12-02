@@ -1177,6 +1177,25 @@
       "keyword": "happy dream",
       "stage": "S1",
       "duration_actual": 21.013
+    },
+    {
+      "id": 152820,
+      "url": "https://pixabay.com/videos/id-152820/",
+      "pageURL": "https://pixabay.com/videos/id-152820/",
+      "photographer": "mafifp_",
+      "user": "mafifp_",
+      "description": "ocean, sea, waves, cliff, scenery, nature, water, explore, indonesia, scenic, beach, outdoors, coast, shore, gulf, drone, aerial video, sky, rock, coastline, island, summer, travel, landscape",
+      "tags": "ocean, sea, waves, cliff, scenery, nature, water, explore, indonesia, scenic, beach, outdoors, coast, shore, gulf, drone, aerial video, sky, rock, coastline, island, summer, travel, landscape",
+      "type": "film",
+      "duration_meta": 27,
+      "file_url": "https://cdn.pixabay.com/video/2023/03/02/152820-804130696_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "indonesia scenery",
+      "stage": "S1",
+      "duration_actual": 27.427
     }
   ]
 }
