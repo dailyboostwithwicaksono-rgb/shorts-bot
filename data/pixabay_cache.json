@@ -1215,6 +1215,25 @@
       "keyword": "sadness",
       "stage": "S1",
       "duration_actual": 28.778
+    },
+    {
+      "id": 137604,
+      "url": "https://pixabay.com/videos/id-137604/",
+      "pageURL": "https://pixabay.com/videos/id-137604/",
+      "photographer": "Natures_Embrace",
+      "user": "Natures_Embrace",
+      "description": "essaouira, morocco, culture, africa, architecture, former, casablanca",
+      "tags": "essaouira, morocco, culture, africa, architecture, former, casablanca",
+      "type": "film",
+      "duration_meta": 17,
+      "file_url": "https://cdn.pixabay.com/video/2022/11/03/137604-767056176_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "indo culture",
+      "stage": "S1",
+      "duration_actual": 17.6
     }
   ]
 }
