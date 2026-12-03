@@ -1348,6 +1348,25 @@
       "keyword": "indocean waves",
       "stage": "S1",
       "duration_actual": 45.993
+    },
+    {
+      "id": 71431,
+      "url": "https://pixabay.com/videos/id-71431/",
+      "pageURL": "https://pixabay.com/videos/id-71431/",
+      "photographer": "ChristianBodhi",
+      "user": "ChristianBodhi",
+      "description": "candle, flame, fire, light, candlelight, prayer, meditation, burn, wax, hope, spiritual, enlightenment, pray, mystical, faith, angel",
+      "tags": "candle, flame, fire, light, candlelight, prayer, meditation, burn, wax, hope, spiritual, enlightenment, pray, mystical, faith, angel",
+      "type": "film",
+      "duration_meta": 58,
+      "file_url": "https://cdn.pixabay.com/video/2021/04/17/71431-538962669_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "hope",
+      "stage": "S1",
+      "duration_actual": 58.005
     }
   ]
 }
