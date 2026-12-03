@@ -1329,6 +1329,25 @@
       "keyword": "new opportunity",
       "stage": "S1",
       "duration_actual": 17.193
+    },
+    {
+      "id": 19368,
+      "url": "https://pixabay.com/videos/id-19368/",
+      "pageURL": "https://pixabay.com/videos/id-19368/",
+      "photographer": "bellergy",
+      "user": "bellergy",
+      "description": "wave, lighthouse, ocean, coast, blue, landscape",
+      "tags": "wave, lighthouse, ocean, coast, blue, landscape",
+      "type": "film",
+      "duration_meta": 46,
+      "file_url": "https://cdn.pixabay.com/video/2018/11/16/19368-301525727_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "indocean waves",
+      "stage": "S1",
+      "duration_actual": 45.993
     }
   ]
 }
