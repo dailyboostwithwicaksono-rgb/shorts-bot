@@ -1310,6 +1310,25 @@
       "keyword": "journey",
       "stage": "S1",
       "duration_actual": 16.127
+    },
+    {
+      "id": 13777,
+      "url": "https://pixabay.com/videos/id-13777/",
+      "pageURL": "https://pixabay.com/videos/id-13777/",
+      "photographer": "Wowa84",
+      "user": "Wowa84",
+      "description": "new years greetings, new years eve, chiang mai, thailand, lanterns, north thailand, sylvester, aerial view, drone, drone flight",
+      "tags": "new years greetings, new years eve, chiang mai, thailand, lanterns, north thailand, sylvester, aerial view, drone, drone flight",
+      "type": "film",
+      "duration_meta": 17,
+      "file_url": "https://cdn.pixabay.com/video/2018/01/11/13777-251867997_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "new opportunity",
+      "stage": "S1",
+      "duration_actual": 17.193
     }
   ]
 }
