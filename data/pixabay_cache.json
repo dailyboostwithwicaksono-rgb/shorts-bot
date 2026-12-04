@@ -1386,6 +1386,25 @@
       "keyword": "inspirational",
       "stage": "S1",
       "duration_actual": 55.322
+    },
+    {
+      "id": 218543,
+      "url": "https://pixabay.com/videos/id-218543/",
+      "pageURL": "https://pixabay.com/videos/id-218543/",
+      "photographer": "LadislavBur",
+      "user": "LadislavBur",
+      "description": "car, road, highway, journey, dodge, durango, nature",
+      "tags": "car, road, highway, journey, dodge, durango, nature",
+      "type": "film",
+      "duration_meta": 16,
+      "file_url": "https://cdn.pixabay.com/video/2024/06/28/218543_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "journey",
+      "stage": "S1",
+      "duration_actual": 16.617
     }
   ]
 }
