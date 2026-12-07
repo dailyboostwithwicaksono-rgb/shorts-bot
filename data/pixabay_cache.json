@@ -1576,6 +1576,25 @@
       "keyword": "achievement",
       "stage": "S1",
       "duration_actual": 29.867
+    },
+    {
+      "id": 40814,
+      "url": "https://pixabay.com/videos/id-40814/",
+      "pageURL": "https://pixabay.com/videos/id-40814/",
+      "photographer": "AlexKopeykin",
+      "user": "AlexKopeykin",
+      "description": "building, hard work, construction, concrete, work, builder, assembly, workers, tool, repair, engineer, architecture, worker",
+      "tags": "building, hard work, construction, concrete, work, builder, assembly, workers, tool, repair, engineer, architecture, worker",
+      "type": "film",
+      "duration_meta": 26,
+      "file_url": "https://cdn.pixabay.com/video/2020/06/01/40814-426920963_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "hard work",
+      "stage": "S1",
+      "duration_actual": 26.16
     }
   ]
 }
