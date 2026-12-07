@@ -1614,6 +1614,25 @@
       "keyword": "nature",
       "stage": "S1",
       "duration_actual": 30.03
+    },
+    {
+      "id": 296958,
+      "url": "https://pixabay.com/videos/id-296958/",
+      "pageURL": "https://pixabay.com/videos/id-296958/",
+      "photographer": "engrahmad2653",
+      "user": "engrahmad2653",
+      "description": "travel, burjkalifa, dubai, uae, emirate, arab, burj-al-arab, burj khalifa, tourists, architecture, building, modern, skyscraper, city, landmark, historical, sunrise, skyline, landscape, urban, cityscape",
+      "tags": "travel, burjkalifa, dubai, uae, emirate, arab, burj-al-arab, burj khalifa, tourists, architecture, building, modern, skyscraper, city, landmark, historical, sunrise, skyline, landscape, urban, cityscape",
+      "type": "film",
+      "duration_meta": 25,
+      "file_url": "https://cdn.pixabay.com/video/2025/08/12/296958_large.mp4",
+      "file_label": "large",
+      "width": 1440,
+      "height": 2560,
+      "source": "pixabay",
+      "keyword": "travel",
+      "stage": "S1",
+      "duration_actual": 25.133
     }
   ]
 }
