@@ -1652,6 +1652,25 @@
       "keyword": "calm",
       "stage": "S1",
       "duration_actual": 29.96
+    },
+    {
+      "id": 74578,
+      "url": "https://pixabay.com/videos/id-74578/",
+      "pageURL": "https://pixabay.com/videos/id-74578/",
+      "photographer": "LAURENTRUGBY",
+      "user": "LAURENTRUGBY",
+      "description": "motorcycle, road, highway, journey, mountains, landscape, France, Occitanie, Payrac",
+      "tags": "motorcycle, road, highway, journey, mountains, landscape, France, Occitanie, Payrac",
+      "type": "film",
+      "duration_meta": 26,
+      "file_url": "https://cdn.pixabay.com/video/2021/05/20/74578-552712232_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "journey",
+      "stage": "S1",
+      "duration_actual": 25.626
     }
   ]
 }
