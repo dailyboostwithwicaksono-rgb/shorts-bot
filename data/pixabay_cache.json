@@ -1709,6 +1709,25 @@
       "keyword": "hope",
       "stage": "S1",
       "duration_actual": 26.126
+    },
+    {
+      "id": 287510,
+      "url": "https://pixabay.com/videos/id-287510/",
+      "pageURL": "https://pixabay.com/videos/id-287510/",
+      "photographer": "Thamnguyen_TBVN",
+      "user": "Thamnguyen_TBVN",
+      "description": "forest, nature, moss, trees, woods, path, landscape, environment, stream, water",
+      "tags": "forest, nature, moss, trees, woods, path, landscape, environment, stream, water",
+      "type": "film",
+      "duration_meta": 16,
+      "file_url": "https://cdn.pixabay.com/video/2025/06/24/287510_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "nature",
+      "stage": "S1",
+      "duration_actual": 16.067
     }
   ]
 }
