@@ -1747,6 +1747,25 @@
       "keyword": "growth",
       "stage": "S1",
       "duration_actual": 28.708
+    },
+    {
+      "id": 143420,
+      "url": "https://pixabay.com/videos/id-143420/",
+      "pageURL": "https://pixabay.com/videos/id-143420/",
+      "photographer": "32141219",
+      "user": "32141219",
+      "description": "pan, food, cook, preparation, spices, ingredients, kitchen, stove",
+      "tags": "pan, food, cook, preparation, spices, ingredients, kitchen, stove",
+      "type": "film",
+      "duration_meta": 27,
+      "file_url": "https://cdn.pixabay.com/video/2022/12/18/143420-782373959_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "preparation",
+      "stage": "S1",
+      "duration_actual": 27.52
     }
   ]
 }
