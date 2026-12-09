@@ -1766,6 +1766,25 @@
       "keyword": "preparation",
       "stage": "S1",
       "duration_actual": 27.52
+    },
+    {
+      "id": 102853,
+      "url": "https://pixabay.com/videos/id-102853/",
+      "pageURL": "https://pixabay.com/videos/id-102853/",
+      "photographer": "JoelFazhari",
+      "user": "JoelFazhari",
+      "description": "ice-skating, ice-rink, skater, girl, person, blue-skate, rental-skate, winter, indoor, recreation, leisure, beginner, balance, gliding, group, sport, exercise, pink-coat, ice, movement",
+      "tags": "ice-skating, ice-rink, skater, girl, person, blue-skate, rental-skate, winter, indoor, recreation, leisure, beginner, balance, gliding, group, sport, exercise, pink-coat, ice, movement",
+      "type": "film",
+      "duration_meta": 18,
+      "file_url": "https://cdn.pixabay.com/video/2021/12/29/102853-661022022_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "beginner",
+      "stage": "S1",
+      "duration_actual": 18.347
     }
   ]
 }
