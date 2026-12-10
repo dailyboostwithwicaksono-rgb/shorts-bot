@@ -1804,6 +1804,25 @@
       "keyword": "nature",
       "stage": "S1",
       "duration_actual": 22.72
+    },
+    {
+      "id": 334865,
+      "url": "https://pixabay.com/videos/id-334865/",
+      "pageURL": "https://pixabay.com/videos/id-334865/",
+      "photographer": "Kamen_A",
+      "user": "Kamen_A",
+      "description": "drone, nature, mountain, landscape, sky, travel, tourism, vacation, trekking, summer, happiness, forest, trees",
+      "tags": "drone, nature, mountain, landscape, sky, travel, tourism, vacation, trekking, summer, happiness, forest, trees",
+      "type": "film",
+      "duration_meta": 27,
+      "file_url": "https://cdn.pixabay.com/video/2026/02/16/334865_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "happiness",
+      "stage": "S1",
+      "duration_actual": 27.778
     }
   ]
 }
