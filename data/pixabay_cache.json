@@ -1880,6 +1880,25 @@
       "keyword": "path",
       "stage": "S1",
       "duration_actual": 20.553
+    },
+    {
+      "id": 302173,
+      "url": "https://pixabay.com/videos/id-302173/",
+      "pageURL": "https://pixabay.com/videos/id-302173/",
+      "photographer": "antonlukin",
+      "user": "antonlukin",
+      "description": "africa, south africa, nature, capetown, drone, landscape, flight, mountains, travel, city, sky, ocean, good hope, cape, cape of good hope",
+      "tags": "africa, south africa, nature, capetown, drone, landscape, flight, mountains, travel, city, sky, ocean, good hope, cape, cape of good hope",
+      "type": "film",
+      "duration_meta": 19,
+      "file_url": "https://cdn.pixabay.com/video/2025/09/06/302173_large.mp4",
+      "file_label": "large",
+      "width": 2160,
+      "height": 3840,
+      "source": "pixabay",
+      "keyword": "hopeful",
+      "stage": "S1",
+      "duration_actual": 19.72
     }
   ]
 }
