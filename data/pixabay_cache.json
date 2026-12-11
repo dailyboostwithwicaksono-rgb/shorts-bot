@@ -1956,6 +1956,25 @@
       "keyword": "inspirational",
       "stage": "S1",
       "duration_actual": 59.593
+    },
+    {
+      "id": 128310,
+      "url": "https://pixabay.com/videos/id-128310/",
+      "pageURL": "https://pixabay.com/videos/id-128310/",
+      "photographer": "Al3xanderD",
+      "user": "Al3xanderD",
+      "description": "climate change, industry, power plant, chemistry, landscape, energy, coal-fired power station, energy transition",
+      "tags": "climate change, industry, power plant, chemistry, landscape, energy, coal-fired power station, energy transition",
+      "type": "film",
+      "duration_meta": 30,
+      "file_url": "https://cdn.pixabay.com/video/2022/08/18/128310-741195822_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "change",
+      "stage": "S1",
+      "duration_actual": 30.96
     }
   ]
 }
