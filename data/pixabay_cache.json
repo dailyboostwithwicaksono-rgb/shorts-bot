@@ -1975,6 +1975,25 @@
       "keyword": "change",
       "stage": "S1",
       "duration_actual": 30.96
+    },
+    {
+      "id": 188778,
+      "url": "https://pixabay.com/videos/id-188778/",
+      "pageURL": "https://pixabay.com/videos/id-188778/",
+      "photographer": "NickyPe",
+      "user": "NickyPe",
+      "description": "winter, snow, person, walking, forest, snowy-path, tree, snowfall, winter-coat, back-view, nature, cold, peaceful, landscape, woodland, snow-covered, outdoors, stroll, overcast, scenic",
+      "tags": "winter, snow, person, walking, forest, snowy-path, tree, snowfall, winter-coat, back-view, nature, cold, peaceful, landscape, woodland, snow-covered, outdoors, stroll, overcast, scenic",
+      "type": "film",
+      "duration_meta": 23,
+      "file_url": "https://cdn.pixabay.com/video/2023/11/12/188778-883818276_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "outdoor view",
+      "stage": "S1",
+      "duration_actual": 23.402
     }
   ]
 }
