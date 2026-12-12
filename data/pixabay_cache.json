@@ -2013,6 +2013,25 @@
       "keyword": "wound",
       "stage": "S3",
       "duration_actual": 13.76
+    },
+    {
+      "id": 229071,
+      "url": "https://pixabay.com/videos/id-229071/",
+      "pageURL": "https://pixabay.com/videos/id-229071/",
+      "photographer": "Amorn_mimi",
+      "user": "Amorn_mimi",
+      "description": "older adult, caregiver, healthcare worker, wheelchair, knee examination, leg support, physical therapy, rehabilitation, senior care, medical care, mobility, patient, outdoor, garden, assistance, compassion, accessibility, leg pain, close-up, recovery",
+      "tags": "older adult, caregiver, healthcare worker, wheelchair, knee examination, leg support, physical therapy, rehabilitation, senior care, medical care, mobility, patient, outdoor, garden, assistance, compassion, accessibility, leg pain, close-up, recovery",
+      "type": "film",
+      "duration_meta": 22,
+      "file_url": "https://cdn.pixabay.com/video/2024/08/31/229071_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "pain",
+      "stage": "S1",
+      "duration_actual": 22.52
     }
   ]
 }
