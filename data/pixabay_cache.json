@@ -1994,6 +1994,25 @@
       "keyword": "outdoor view",
       "stage": "S1",
       "duration_actual": 23.402
+    },
+    {
+      "id": 61417,
+      "url": "https://pixabay.com/videos/id-61417/",
+      "pageURL": "https://pixabay.com/videos/id-61417/",
+      "photographer": "AlexKopeykin",
+      "user": "AlexKopeykin",
+      "description": "soldier, wounded-soldier, military, rescue, evacuation, carry, rifle, camouflage, uniform, armored-vehicle, battlefield, war, combat, autumn, forest, fallen-leaf, teamwork, casualty, military-vehicle, tactical",
+      "tags": "soldier, wounded-soldier, military, rescue, evacuation, carry, rifle, camouflage, uniform, armored-vehicle, battlefield, war, combat, autumn, forest, fallen-leaf, teamwork, casualty, military-vehicle, tactical",
+      "type": "film",
+      "duration_meta": 14,
+      "file_url": "https://cdn.pixabay.com/video/2021/01/07/61417-498529698_large.mp4",
+      "file_label": "large",
+      "width": 1920,
+      "height": 1080,
+      "source": "pixabay",
+      "keyword": "wound",
+      "stage": "S3",
+      "duration_actual": 13.76
     }
   ]
 }
