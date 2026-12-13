@@ -2070,6 +2070,25 @@
       "keyword": "meaning of life",
       "stage": "S1",
       "duration_actual": 28.757
+    },
+    {
+      "id": 348057,
+      "url": "https://pixabay.com/videos/id-348057/",
+      "pageURL": "https://pixabay.com/videos/id-348057/",
+      "photographer": "Gylfi",
+      "user": "Gylfi",
+      "description": "geothermal, iceland, nature, steam, landscape, natural, mountain, waterfall, trees, snow, winter, cold, frost, snowy, frozen, ice, cliffs",
+      "tags": "geothermal, iceland, nature, steam, landscape, natural, mountain, waterfall, trees, snow, winter, cold, frost, snowy, frozen, ice, cliffs",
+      "type": "film",
+      "duration_meta": 22,
+      "file_url": "https://cdn.pixabay.com/video/2026/04/21/348057_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "cold",
+      "stage": "S1",
+      "duration_actual": 22.055
     }
   ]
 }
