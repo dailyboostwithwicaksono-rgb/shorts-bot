@@ -2051,6 +2051,25 @@
       "keyword": "slow motion",
       "stage": "S1",
       "duration_actual": 59.605
+    },
+    {
+      "id": 45686,
+      "url": "https://pixabay.com/videos/id-45686/",
+      "pageURL": "https://pixabay.com/videos/id-45686/",
+      "photographer": "bianhpro1st",
+      "user": "bianhpro1st",
+      "description": "street, man, worker, vietnam, life",
+      "tags": "street, man, worker, vietnam, life",
+      "type": "film",
+      "duration_meta": 29,
+      "file_url": "https://cdn.pixabay.com/video/2020/07/27/45686-446485357_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "meaning of life",
+      "stage": "S1",
+      "duration_actual": 28.757
     }
   ]
 }
