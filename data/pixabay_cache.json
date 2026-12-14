@@ -2146,6 +2146,25 @@
       "keyword": "collision impact",
       "stage": "S3",
       "duration_actual": 12.32
+    },
+    {
+      "id": 144453,
+      "url": "https://pixabay.com/videos/id-144453/",
+      "pageURL": "https://pixabay.com/videos/id-144453/",
+      "photographer": "Rich123454",
+      "user": "Rich123454",
+      "description": "woman, money, cash, banknote, US-dollar, counting, finance, wealth, savings, financial success, playful, smiling, glasses, white-shirt, houseplant, home, portrait, joy, currency, holding money",
+      "tags": "woman, money, cash, banknote, US-dollar, counting, finance, wealth, savings, financial success, playful, smiling, glasses, white-shirt, houseplant, home, portrait, joy, currency, holding money",
+      "type": "film",
+      "duration_meta": 31,
+      "file_url": "https://cdn.pixabay.com/video/2022/12/27/144453-784605675_large.mp4",
+      "file_label": "large",
+      "width": 4096,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "success quote",
+      "stage": "S1",
+      "duration_actual": 31.8
     }
   ]
 }
