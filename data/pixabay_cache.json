@@ -2127,6 +2127,25 @@
       "keyword": "peaceful nature",
       "stage": "S1",
       "duration_actual": 49.258
+    },
+    {
+      "id": 9293,
+      "url": "https://pixabay.com/videos/id-9293/",
+      "pageURL": "https://pixabay.com/videos/id-9293/",
+      "photographer": "Felix-Mittermeier",
+      "user": "Felix-Mittermeier",
+      "description": "rock, stone, sand, soil, impact, crater, dust, debris, shockwave, ripple, concentric, collision, meteorite, asteroid, simulation, experiment, geology, science, landscape, dry, impact-crater, motion",
+      "tags": "rock, stone, sand, soil, impact, crater, dust, debris, shockwave, ripple, concentric, collision, meteorite, asteroid, simulation, experiment, geology, science, landscape, dry, impact-crater, motion",
+      "type": "film",
+      "duration_meta": 12,
+      "file_url": "https://cdn.pixabay.com/video/2017/05/22/9293-219398301_large.mp4",
+      "file_label": "large",
+      "width": 1920,
+      "height": 1080,
+      "source": "pixabay",
+      "keyword": "collision impact",
+      "stage": "S3",
+      "duration_actual": 12.32
     }
   ]
 }
