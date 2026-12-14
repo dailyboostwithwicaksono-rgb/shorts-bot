@@ -2184,6 +2184,25 @@
       "keyword": "education",
       "stage": "S1",
       "duration_actual": 15.615
+    },
+    {
+      "id": 348656,
+      "url": "https://pixabay.com/videos/id-348656/",
+      "pageURL": "https://pixabay.com/videos/id-348656/",
+      "photographer": "adege",
+      "user": "adege",
+      "description": "dandelion, flower, bloom, flowering, opening, time-lapse, macro, close-up, yellow, orange, petal, stem, plant, botanical, flora, nature, wildflower, growth, black-background, isolated",
+      "tags": "dandelion, flower, bloom, flowering, opening, time-lapse, macro, close-up, yellow, orange, petal, stem, plant, botanical, flora, nature, wildflower, growth, black-background, isolated",
+      "type": "film",
+      "duration_meta": 20,
+      "file_url": "https://cdn.pixabay.com/video/2026/04/24/348656_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "isolated",
+      "stage": "S1",
+      "duration_actual": 20.8
     }
   ]
 }
