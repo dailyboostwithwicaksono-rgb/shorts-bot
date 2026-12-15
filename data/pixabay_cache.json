@@ -2222,6 +2222,25 @@
       "keyword": "sunrise",
       "stage": "S1",
       "duration_actual": 23.16
+    },
+    {
+      "id": 238231,
+      "url": "https://pixabay.com/videos/id-238231/",
+      "pageURL": "https://pixabay.com/videos/id-238231/",
+      "photographer": "MountainDweller",
+      "user": "MountainDweller",
+      "description": "hourglass, sand, time, timer, clock, glass, close-up, wooden-table, tabletop, still-life, countdown, time-passage, brown, interior, decor, centerpiece, focus, hourglass-sand, patience, pink",
+      "tags": "hourglass, sand, time, timer, clock, glass, close-up, wooden-table, tabletop, still-life, countdown, time-passage, brown, interior, decor, centerpiece, focus, hourglass-sand, patience, pink",
+      "type": "film",
+      "duration_meta": 23,
+      "file_url": "https://cdn.pixabay.com/video/2024/10/25/238231_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "patience",
+      "stage": "S1",
+      "duration_actual": 23.657
     }
   ]
 }
