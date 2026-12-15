@@ -2279,6 +2279,25 @@
       "keyword": "philosophy quote",
       "stage": "S6",
       "duration_actual": 15.0
+    },
+    {
+      "id": 345062,
+      "url": "https://pixabay.com/videos/id-345062/",
+      "pageURL": "https://pixabay.com/videos/id-345062/",
+      "photographer": "adege",
+      "user": "adege",
+      "description": "cherry blossom, flower, blossom, blooming, flower bud, branch, spring, time-lapse, macro, close-up, white, pink, nature, black background, ornamental tree, Prunus, petal, floral, growth, studio",
+      "tags": "cherry blossom, flower, blossom, blooming, flower bud, branch, spring, time-lapse, macro, close-up, white, pink, nature, black background, ornamental tree, Prunus, petal, floral, growth, studio",
+      "type": "film",
+      "duration_meta": 23,
+      "file_url": "https://cdn.pixabay.com/video/2026/04/07/345062_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "nature time",
+      "stage": "S1",
+      "duration_actual": 23.2
     }
   ]
 }
