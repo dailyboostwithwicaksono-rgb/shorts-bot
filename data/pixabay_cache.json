@@ -2336,6 +2336,25 @@
       "keyword": "lonely",
       "stage": "S1",
       "duration_actual": 40.833
+    },
+    {
+      "id": 318885,
+      "url": "https://pixabay.com/videos/id-318885/",
+      "pageURL": "https://pixabay.com/videos/id-318885/",
+      "photographer": "D-GM",
+      "user": "D-GM",
+      "description": "Switzerland, Lauterbrunnen, Alps, mountain, valley, cliff, rock-face, forest, autumn, snow, mountain-peak, road, winding-road, aerial, drone, landscape, nature, alpine, evergreen, scenic",
+      "tags": "Switzerland, Lauterbrunnen, Alps, mountain, valley, cliff, rock-face, forest, autumn, snow, mountain-peak, road, winding-road, aerial, drone, landscape, nature, alpine, evergreen, scenic",
+      "type": "film",
+      "duration_meta": 58,
+      "file_url": "https://cdn.pixabay.com/video/2025/11/29/318885_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "road",
+      "stage": "S1",
+      "duration_actual": 58.926
     }
   ]
 }
