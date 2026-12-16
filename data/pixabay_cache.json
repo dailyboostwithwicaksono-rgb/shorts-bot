@@ -2374,6 +2374,25 @@
       "keyword": "freedom",
       "stage": "S3",
       "duration_actual": 59.092
+    },
+    {
+      "id": 327241,
+      "url": "https://pixabay.com/videos/id-327241/",
+      "pageURL": "https://pixabay.com/videos/id-327241/",
+      "photographer": "Engin_Akyurt",
+      "user": "Engin_Akyurt",
+      "description": "pier, wooden pier, wave, sea, ocean, pebble beach, shoreline, surf, sea foam, storm, overcast sky, cloud, monochrome, black-and-white, seascape, coast, broken pier, crashing wave, water, dramatic",
+      "tags": "pier, wooden pier, wave, sea, ocean, pebble beach, shoreline, surf, sea foam, storm, overcast sky, cloud, monochrome, black-and-white, seascape, coast, broken pier, crashing wave, water, dramatic",
+      "type": "film",
+      "duration_meta": 59,
+      "file_url": "https://cdn.pixabay.com/video/2026/01/12/327241_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "broken",
+      "stage": "S1",
+      "duration_actual": 59.693
     }
   ]
 }
