@@ -2393,6 +2393,25 @@
       "keyword": "broken",
       "stage": "S1",
       "duration_actual": 59.693
+    },
+    {
+      "id": 280986,
+      "url": "https://pixabay.com/videos/id-280986/",
+      "pageURL": "https://pixabay.com/videos/id-280986/",
+      "photographer": "TonyDias7",
+      "user": "TonyDias7",
+      "description": "rocky beach, ocean wave, sea, coastline, shoreline, rock, surf, seafoam, splash, spray, sand, blue sky, horizon, turquoise water, coastal landscape, breaking wave, seascape, sunny, nature, ocean view",
+      "tags": "rocky beach, ocean wave, sea, coastline, shoreline, rock, surf, seafoam, splash, spray, sand, blue sky, horizon, turquoise water, coastal landscape, breaking wave, seascape, sunny, nature, ocean view",
+      "type": "film",
+      "duration_meta": 49,
+      "file_url": "https://cdn.pixabay.com/video/2025/05/23/280986_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "inspirational",
+      "stage": "S1",
+      "duration_actual": 49.92
     }
   ]
 }
