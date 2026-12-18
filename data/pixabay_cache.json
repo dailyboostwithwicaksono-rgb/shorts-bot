@@ -2469,6 +2469,25 @@
       "keyword": "success",
       "stage": "S3",
       "duration_actual": 20.0
+    },
+    {
+      "id": 6997,
+      "url": "https://pixabay.com/videos/id-6997/",
+      "pageURL": "https://pixabay.com/videos/id-6997/",
+      "photographer": "Nawalescape",
+      "user": "Nawalescape",
+      "description": "salon, beauty, aromatherapy, spa, natural, aroma, essential, relaxation, therapy, bottle, massage, aromatic, herbal, bath, treatment, wellness, nature, body, floral",
+      "tags": "salon, beauty, aromatherapy, spa, natural, aroma, essential, relaxation, therapy, bottle, massage, aromatic, herbal, bath, treatment, wellness, nature, body, floral",
+      "type": "film",
+      "duration_meta": 12,
+      "file_url": "https://cdn.pixabay.com/video/2017/01/02/6997-197914445_large.mp4",
+      "file_label": "large",
+      "width": 1920,
+      "height": 1080,
+      "source": "pixabay",
+      "keyword": "essential",
+      "stage": "S6",
+      "duration_actual": 12.04
     }
   ]
 }
