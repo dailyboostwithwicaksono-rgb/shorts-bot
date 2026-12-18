@@ -2507,6 +2507,25 @@
       "keyword": "falling",
       "stage": "S1",
       "duration_actual": 12.095
+    },
+    {
+      "id": 70796,
+      "url": "https://pixabay.com/videos/id-70796/",
+      "pageURL": "https://pixabay.com/videos/id-70796/",
+      "photographer": "daniloriba",
+      "user": "daniloriba",
+      "description": "waves, ocean, sea, beach, coastline, nature, aerial, landscape, forest, shoreline, seafoam, sand, water, natural, outdoors, serene, scenic, tranquil, wilderness, remote",
+      "tags": "waves, ocean, sea, beach, coastline, nature, aerial, landscape, forest, shoreline, seafoam, sand, water, natural, outdoors, serene, scenic, tranquil, wilderness, remote",
+      "type": "film",
+      "duration_meta": 27,
+      "file_url": "https://cdn.pixabay.com/video/2021/04/12/70796-538877060_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "nature",
+      "stage": "S1",
+      "duration_actual": 27.461
     }
   ]
 }
