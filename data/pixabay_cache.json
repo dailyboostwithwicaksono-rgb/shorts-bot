@@ -2488,6 +2488,25 @@
       "keyword": "essential",
       "stage": "S6",
       "duration_actual": 12.04
+    },
+    {
+      "id": 53347,
+      "url": "https://pixabay.com/videos/id-53347/",
+      "pageURL": "https://pixabay.com/videos/id-53347/",
+      "photographer": "NickyPe",
+      "user": "NickyPe",
+      "description": "autumn, tree, yellow, leaf, foliage, maple, branch, trunk, birdhouse, forest, mountain, landscape, nature, woodland, golden, seasonal, scenic, countryside, outdoors, calm",
+      "tags": "autumn, tree, yellow, leaf, foliage, maple, branch, trunk, birdhouse, forest, mountain, landscape, nature, woodland, golden, seasonal, scenic, countryside, outdoors, calm",
+      "type": "film",
+      "duration_meta": 12,
+      "file_url": "https://cdn.pixabay.com/video/2020/10/26/53347-472605988_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "falling",
+      "stage": "S1",
+      "duration_actual": 12.095
     }
   ]
 }
