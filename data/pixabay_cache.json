@@ -2526,6 +2526,25 @@
       "keyword": "nature",
       "stage": "S1",
       "duration_actual": 27.461
+    },
+    {
+      "id": 134053,
+      "url": "https://pixabay.com/videos/id-134053/",
+      "pageURL": "https://pixabay.com/videos/id-134053/",
+      "photographer": "Matias_Luge",
+      "user": "Matias_Luge",
+      "description": "rain, raindrop, rainfall, balcony, railing, water, dripping, wet, weather, greenery, foliage, tree, forest, outdoor, overcast, close-up, stillness, nature, metal, vertical-bar",
+      "tags": "rain, raindrop, rainfall, balcony, railing, water, dripping, wet, weather, greenery, foliage, tree, forest, outdoor, overcast, close-up, stillness, nature, metal, vertical-bar",
+      "type": "film",
+      "duration_meta": 19,
+      "file_url": "https://cdn.pixabay.com/video/2022/10/08/134053-758543952_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "water dripping",
+      "stage": "S1",
+      "duration_actual": 19.327
     }
   ]
 }
