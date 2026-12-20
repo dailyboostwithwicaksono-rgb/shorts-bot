@@ -2583,6 +2583,25 @@
       "keyword": "contract",
       "stage": "S1",
       "duration_actual": 28.415
+    },
+    {
+      "id": 209424,
+      "url": "https://pixabay.com/videos/id-209424/",
+      "pageURL": "https://pixabay.com/videos/id-209424/",
+      "photographer": "NGUYENTHONG7997",
+      "user": "NGUYENTHONG7997",
+      "description": "pour-over coffee, coffee, coffee brewing, gooseneck kettle, coffee dripper, paper filter, glass carafe, ground coffee, hot water, manual brewing, barista, caffeine, kitchen, countertop, slow pour, specialty coffee, coffee preparation, filter coffee, indoor, minimalism",
+      "tags": "pour-over coffee, coffee, coffee brewing, gooseneck kettle, coffee dripper, paper filter, glass carafe, ground coffee, hot water, manual brewing, barista, caffeine, kitchen, countertop, slow pour, specialty coffee, coffee preparation, filter coffee, indoor, minimalism",
+      "type": "film",
+      "duration_meta": 36,
+      "file_url": "https://cdn.pixabay.com/video/2024/04/25/209424_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "morning routine",
+      "stage": "S1",
+      "duration_actual": 36.303
     }
   ]
 }
