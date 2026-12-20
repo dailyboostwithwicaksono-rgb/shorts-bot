@@ -2602,6 +2602,25 @@
       "keyword": "morning routine",
       "stage": "S1",
       "duration_actual": 36.303
+    },
+    {
+      "id": 356398,
+      "url": "https://pixabay.com/videos/id-356398/",
+      "pageURL": "https://pixabay.com/videos/id-356398/",
+      "photographer": "Engin_Akyurt",
+      "user": "Engin_Akyurt",
+      "description": "waterfall, river, landscape, nature, water, flow, forest, trees, meditation, green, summer, tourism, paradise, tropical, journey, beautiful, background, mountain, lake, reflection",
+      "tags": "waterfall, river, landscape, nature, water, flow, forest, trees, meditation, green, summer, tourism, paradise, tropical, journey, beautiful, background, mountain, lake, reflection",
+      "type": "film",
+      "duration_meta": 59,
+      "file_url": "https://cdn.pixabay.com/video/2026/06/03/356398_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "journey",
+      "stage": "S1",
+      "duration_actual": 59.86
     }
   ]
 }
