@@ -2792,6 +2792,25 @@
       "keyword": "peaceful landscape",
       "stage": "S1",
       "duration_actual": 19.818
+    },
+    {
+      "id": 9796,
+      "url": "https://pixabay.com/videos/id-9796/",
+      "pageURL": "https://pixabay.com/videos/id-9796/",
+      "photographer": "lukasbieri",
+      "user": "lukasbieri",
+      "description": "forest, forest-road, gravel-road, aerial-view, drone-footage, conifer, spruce, woodland, landscape, mountain, hillside, Switzerland, Bernese-Oberland, Gäggersteg, cabin, cloud, green, summer, remote, flyover, nature, scenic, establishing-shot",
+      "tags": "forest, forest-road, gravel-road, aerial-view, drone-footage, conifer, spruce, woodland, landscape, mountain, hillside, Switzerland, Bernese-Oberland, Gäggersteg, cabin, cloud, green, summer, remote, flyover, nature, scenic, establishing-shot",
+      "type": "film",
+      "duration_meta": 19,
+      "file_url": "https://cdn.pixabay.com/video/2017/06/11/9796-221163273_large.mp4",
+      "file_label": "large",
+      "width": 4096,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "indo mood",
+      "stage": "S1",
+      "duration_actual": 19.2
     }
   ]
 }
