@@ -2868,6 +2868,25 @@
       "keyword": "peaceful landscape",
       "stage": "S1",
       "duration_actual": 20.4
+    },
+    {
+      "id": 262603,
+      "url": "https://pixabay.com/videos/id-262603/",
+      "pageURL": "https://pixabay.com/videos/id-262603/",
+      "photographer": "WonderfulBali_",
+      "user": "WonderfulBali_",
+      "description": "Nusa Penida, Bali, Indonesia, coastline, cliff, sea stack, turquoise sea, ocean, wave, beach, island, tropical, aerial view, drone, viewpoint, hiking trail, tourist, nature, coastal landscape, green, blue, travel",
+      "tags": "Nusa Penida, Bali, Indonesia, coastline, cliff, sea stack, turquoise sea, ocean, wave, beach, island, tropical, aerial view, drone, viewpoint, hiking trail, tourist, nature, coastal landscape, green, blue, travel",
+      "type": "film",
+      "duration_meta": 16,
+      "file_url": "https://cdn.pixabay.com/video/2025/03/05/262603_large.mp4",
+      "file_label": "large",
+      "width": 1080,
+      "height": 1920,
+      "source": "pixabay",
+      "keyword": "indonesia",
+      "stage": "S1",
+      "duration_actual": 16.316
     }
   ]
 }
