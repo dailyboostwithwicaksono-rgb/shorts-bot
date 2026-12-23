@@ -2887,6 +2887,25 @@
       "keyword": "indonesia",
       "stage": "S1",
       "duration_actual": 16.316
+    },
+    {
+      "id": 37664,
+      "url": "https://pixabay.com/videos/id-37664/",
+      "pageURL": "https://pixabay.com/videos/id-37664/",
+      "photographer": "Ronin_Studio_Munich",
+      "user": "Ronin_Studio_Munich",
+      "description": "rice, farmer, rice field, rice terrace, agriculture, cultivation, Bali, Indonesia, rural, landscape, sunrise, mist, sunlight, tropical, palm tree, hut, green, hillside, field, farming",
+      "tags": "rice, farmer, rice field, rice terrace, agriculture, cultivation, Bali, Indonesia, rural, landscape, sunrise, mist, sunlight, tropical, palm tree, hut, green, hillside, field, farming",
+      "type": "film",
+      "duration_meta": 21,
+      "file_url": "https://cdn.pixabay.com/video/2020/04/30/37664-418005769_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "rice field",
+      "stage": "S1",
+      "duration_actual": 20.562
     }
   ]
 }
