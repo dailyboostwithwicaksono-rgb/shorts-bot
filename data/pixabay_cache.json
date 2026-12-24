@@ -2906,6 +2906,25 @@
       "keyword": "rice field",
       "stage": "S1",
       "duration_actual": 20.562
+    },
+    {
+      "id": 142211,
+      "url": "https://pixabay.com/videos/id-142211/",
+      "pageURL": "https://pixabay.com/videos/id-142211/",
+      "photographer": "Merzaye",
+      "user": "Merzaye",
+      "description": "agriculture, rural, farm, green, greenland, forest, summer, footage, garden, indonesia, drone, nature",
+      "tags": "agriculture, rural, farm, green, greenland, forest, summer, footage, garden, indonesia, drone, nature",
+      "type": "film",
+      "duration_meta": 18,
+      "file_url": "https://cdn.pixabay.com/video/2022/12/09/142211-779684625_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "indonesia",
+      "stage": "S1",
+      "duration_actual": 18.217
     }
   ]
 }
