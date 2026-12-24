@@ -2963,6 +2963,25 @@
       "keyword": "quiet room",
       "stage": "S1",
       "duration_actual": 61.042
+    },
+    {
+      "id": 258021,
+      "url": "https://pixabay.com/videos/id-258021/",
+      "pageURL": "https://pixabay.com/videos/id-258021/",
+      "photographer": "Fahmiajik",
+      "user": "Fahmiajik",
+      "description": "Tugu Yogyakarta, monument, roundabout, traffic, city, night, aerial view, Indonesia, Yogyakarta, intersection, road, car, motorcycle, bus, vehicle, crosswalk, illumination, landmark, urban, architecture",
+      "tags": "Tugu Yogyakarta, monument, roundabout, traffic, city, night, aerial view, Indonesia, Yogyakarta, intersection, road, car, motorcycle, bus, vehicle, crosswalk, illumination, landmark, urban, architecture",
+      "type": "film",
+      "duration_meta": 39,
+      "file_url": "https://cdn.pixabay.com/video/2025/02/13/258021_large.mp4",
+      "file_label": "large",
+      "width": 1440,
+      "height": 2560,
+      "source": "pixabay",
+      "keyword": "indonesia culture",
+      "stage": "S1",
+      "duration_actual": 39.907
     }
   ]
 }
