@@ -2982,6 +2982,25 @@
       "keyword": "indonesia culture",
       "stage": "S1",
       "duration_actual": 39.907
+    },
+    {
+      "id": 172747,
+      "url": "https://pixabay.com/videos/id-172747/",
+      "pageURL": "https://pixabay.com/videos/id-172747/",
+      "photographer": "Engin_Akyurt",
+      "user": "Engin_Akyurt",
+      "description": "alarm clock, clock, time, second hand, minute hand, analog clock, red, rock, shoreline, sea, water, ripple, coast, outdoor, time passing, ticking, wake-up, punctuality, deadline, time management, still life, close-up",
+      "tags": "alarm clock, clock, time, second hand, minute hand, analog clock, red, rock, shoreline, sea, water, ripple, coast, outdoor, time passing, ticking, wake-up, punctuality, deadline, time management, still life, close-up",
+      "type": "film",
+      "duration_meta": 30,
+      "file_url": "https://cdn.pixabay.com/video/2023/07/22/172747-847860574_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "time passing",
+      "stage": "S1",
+      "duration_actual": 30.5
     }
   ]
 }
