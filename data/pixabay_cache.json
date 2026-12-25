@@ -3001,6 +3001,25 @@
       "keyword": "time passing",
       "stage": "S1",
       "duration_actual": 30.5
+    },
+    {
+      "id": 163784,
+      "url": "https://pixabay.com/videos/id-163784/",
+      "pageURL": "https://pixabay.com/videos/id-163784/",
+      "photographer": "Javaistan",
+      "user": "Javaistan",
+      "description": "Jakarta, Indonesia, Bundaran HI, Welcome Monument, Statue, Fountain, Roundabout, Cityscape, Skyline, Skyscraper, Traffic, Road, Aerial view, Drone, Urban, Landmark, Architecture, Business district, Daytime, Blue sky, Plaza",
+      "tags": "Jakarta, Indonesia, Bundaran HI, Welcome Monument, Statue, Fountain, Roundabout, Cityscape, Skyline, Skyscraper, Traffic, Road, Aerial view, Drone, Urban, Landmark, Architecture, Business district, Daytime, Blue sky, Plaza",
+      "type": "film",
+      "duration_meta": 23,
+      "file_url": "https://cdn.pixabay.com/video/2023/05/19/163784-828705241_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "indonesia",
+      "stage": "S1",
+      "duration_actual": 23.913
     }
   ]
 }
