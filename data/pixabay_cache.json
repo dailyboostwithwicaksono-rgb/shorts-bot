@@ -3039,6 +3039,25 @@
       "keyword": "outdoor",
       "stage": "S1",
       "duration_actual": 25.167
+    },
+    {
+      "id": 307864,
+      "url": "https://pixabay.com/videos/id-307864/",
+      "pageURL": "https://pixabay.com/videos/id-307864/",
+      "photographer": "Ponnguyenduy",
+      "user": "Ponnguyenduy",
+      "description": "windmill, sunset, landscape, renewable, energy, green, fields, farm, sky, orange, tranquil, wind, turbine, silhouette, technology, sustainable, scenery, horizon, power, nature",
+      "tags": "windmill, sunset, landscape, renewable, energy, green, fields, farm, sky, orange, tranquil, wind, turbine, silhouette, technology, sustainable, scenery, horizon, power, nature",
+      "type": "film",
+      "duration_meta": 19,
+      "file_url": "https://cdn.pixabay.com/video/2025/10/04/307864_large.mp4",
+      "file_label": "large",
+      "width": 2160,
+      "height": 3840,
+      "source": "pixabay",
+      "keyword": "mind power",
+      "stage": "S1",
+      "duration_actual": 19.8
     }
   ]
 }
