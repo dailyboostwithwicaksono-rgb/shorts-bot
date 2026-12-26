@@ -3115,6 +3115,25 @@
       "keyword": "change",
       "stage": "S1",
       "duration_actual": 59.525
+    },
+    {
+      "id": 64729,
+      "url": "https://pixabay.com/videos/id-64729/",
+      "pageURL": "https://pixabay.com/videos/id-64729/",
+      "photographer": "ChristianBodhi",
+      "user": "ChristianBodhi",
+      "description": "man, clouds, mirror, lake, sky, peaceful, loop, abstract, water, reflection, spiritual, meditation, mindfulness, dream, solitude, blue, nature, tranquil, serene, ambient",
+      "tags": "man, clouds, mirror, lake, sky, peaceful, loop, abstract, water, reflection, spiritual, meditation, mindfulness, dream, solitude, blue, nature, tranquil, serene, ambient",
+      "type": "film",
+      "duration_meta": 40,
+      "file_url": "https://cdn.pixabay.com/video/2021/02/09/64729-510542342_large.mp4",
+      "file_label": "large",
+      "width": 1920,
+      "height": 1080,
+      "source": "pixabay",
+      "keyword": "mindfulness",
+      "stage": "S3",
+      "duration_actual": 39.68
     }
   ]
 }
