@@ -3058,6 +3058,25 @@
       "keyword": "mind power",
       "stage": "S1",
       "duration_actual": 19.8
+    },
+    {
+      "id": 242803,
+      "url": "https://pixabay.com/videos/id-242803/",
+      "pageURL": "https://pixabay.com/videos/id-242803/",
+      "photographer": "Gylfi",
+      "user": "Gylfi",
+      "description": "close-up, waterfall, cascading, nature, water, liquid, flow, flowing, river, fresh, slow-motion, detailed, splash, mist, powerful, soothing, natural, environment, white, motion",
+      "tags": "close-up, waterfall, cascading, nature, water, liquid, flow, flowing, river, fresh, slow-motion, detailed, splash, mist, powerful, soothing, natural, environment, white, motion",
+      "type": "film",
+      "duration_meta": 25,
+      "file_url": "https://cdn.pixabay.com/video/2024/11/22/242803_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "slow motion",
+      "stage": "S1",
+      "duration_actual": 25.325
     }
   ]
 }
