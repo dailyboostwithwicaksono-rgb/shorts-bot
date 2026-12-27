@@ -3153,6 +3153,25 @@
       "keyword": "deep thoughts",
       "stage": "S3",
       "duration_actual": 27.24
+    },
+    {
+      "id": 49131,
+      "url": "https://pixabay.com/videos/id-49131/",
+      "pageURL": "https://pixabay.com/videos/id-49131/",
+      "photographer": "Engin_Akyurt",
+      "user": "Engin_Akyurt",
+      "description": "ocean, sea, wave, water, horizon, monochrome, black-and-white, seascape, swell, ripple, surface, sky, nature, outdoors, low-angle, water-level, movement, texture, minimalism, calm",
+      "tags": "ocean, sea, wave, water, horizon, monochrome, black-and-white, seascape, swell, ripple, surface, sky, nature, outdoors, low-angle, water-level, movement, texture, minimalism, calm",
+      "type": "film",
+      "duration_meta": 29,
+      "file_url": "https://cdn.pixabay.com/video/2020/09/05/49131-459186455_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "minimalist",
+      "stage": "S1",
+      "duration_actual": 29.4
     }
   ]
 }
