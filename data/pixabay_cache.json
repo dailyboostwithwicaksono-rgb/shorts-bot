@@ -3172,6 +3172,25 @@
       "keyword": "minimalist",
       "stage": "S1",
       "duration_actual": 29.4
+    },
+    {
+      "id": 147560,
+      "url": "https://pixabay.com/videos/id-147560/",
+      "pageURL": "https://pixabay.com/videos/id-147560/",
+      "photographer": "ukesh012h",
+      "user": "ukesh012h",
+      "description": "bicycle, mountain bike, cycling, cyclist, first-person, point-of-view, downhill, staircase, stone stair, urban trail, off-road, action camera, handlebar, bicycle tire, adventure, golden hour, sunlight, outdoor, bike riding, stone path",
+      "tags": "bicycle, mountain bike, cycling, cyclist, first-person, point-of-view, downhill, staircase, stone stair, urban trail, off-road, action camera, handlebar, bicycle tire, adventure, golden hour, sunlight, outdoor, bike riding, stone path",
+      "type": "film",
+      "duration_meta": 17,
+      "file_url": "https://cdn.pixabay.com/video/2023/01/22/147560-791705573_large.mp4",
+      "file_label": "large",
+      "width": 1080,
+      "height": 1920,
+      "source": "pixabay",
+      "keyword": "bicycle",
+      "stage": "S1",
+      "duration_actual": 17.533
     }
   ]
 }
