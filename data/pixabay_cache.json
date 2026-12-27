@@ -3134,6 +3134,25 @@
       "keyword": "mindfulness",
       "stage": "S3",
       "duration_actual": 39.68
+    },
+    {
+      "id": 272641,
+      "url": "https://pixabay.com/videos/id-272641/",
+      "pageURL": "https://pixabay.com/videos/id-272641/",
+      "photographer": "DespiertaYa",
+      "user": "DespiertaYa",
+      "description": "sad, depression, sadness, loneliness, stress",
+      "tags": "sad, depression, sadness, loneliness, stress",
+      "type": "film",
+      "duration_meta": 27,
+      "file_url": "https://cdn.pixabay.com/video/2025/04/17/272641_large.mp4",
+      "file_label": "large",
+      "width": 2048,
+      "height": 1080,
+      "source": "pixabay",
+      "keyword": "deep thoughts",
+      "stage": "S3",
+      "duration_actual": 27.24
     }
   ]
 }
