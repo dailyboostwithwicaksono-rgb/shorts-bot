@@ -3229,6 +3229,25 @@
       "keyword": "speech",
       "stage": "S4",
       "duration_actual": 5.93
+    },
+    {
+      "id": 69626,
+      "url": "https://pixabay.com/videos/id-69626/",
+      "pageURL": "https://pixabay.com/videos/id-69626/",
+      "photographer": "SalvadorVaron",
+      "user": "SalvadorVaron",
+      "description": "student, library, studio booth, learn, learning, knowledge, university, education, research, individual",
+      "tags": "student, library, studio booth, learn, learning, knowledge, university, education, research, individual",
+      "type": "film",
+      "duration_meta": 34,
+      "file_url": "https://cdn.pixabay.com/video/2021/03/31/69626-531621054_large.mp4",
+      "file_label": "large",
+      "width": 1920,
+      "height": 1080,
+      "source": "pixabay",
+      "keyword": "individuality",
+      "stage": "S3",
+      "duration_actual": 34.495
     }
   ]
 }
