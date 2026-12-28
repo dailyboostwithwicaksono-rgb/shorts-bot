@@ -3248,6 +3248,25 @@
       "keyword": "individuality",
       "stage": "S3",
       "duration_actual": 34.495
+    },
+    {
+      "id": 236711,
+      "url": "https://pixabay.com/videos/id-236711/",
+      "pageURL": "https://pixabay.com/videos/id-236711/",
+      "photographer": "Engin_Akyurt",
+      "user": "Engin_Akyurt",
+      "description": "campfire, fire, flame, smoke, wood, ember, spark, night, twilight, campsite, outdoors, wilderness, hill, silhouette, hut, orange, glow, burning, bonfire, darkness, sky, nature",
+      "tags": "campfire, fire, flame, smoke, wood, ember, spark, night, twilight, campsite, outdoors, wilderness, hill, silhouette, hut, orange, glow, burning, bonfire, darkness, sky, nature",
+      "type": "film",
+      "duration_meta": 32,
+      "file_url": "https://cdn.pixabay.com/video/2024/10/17/236711_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "silhouette",
+      "stage": "S1",
+      "duration_actual": 32.366
     }
   ]
 }
