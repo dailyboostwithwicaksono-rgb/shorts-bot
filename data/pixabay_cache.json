@@ -3210,6 +3210,25 @@
       "keyword": "self discovery",
       "stage": "S3",
       "duration_actual": 69.503
+    },
+    {
+      "id": 128393,
+      "url": "https://pixabay.com/videos/id-128393/",
+      "pageURL": "https://pixabay.com/videos/id-128393/",
+      "photographer": "blackmarketmusic",
+      "user": "blackmarketmusic",
+      "description": "microphone, condenser microphone, audio recording, sound recording, recording studio, podcast, broadcasting, voice, speech, music production, audio equipment, shock mount, studio microphone, headphones, close-up, technology, professional, selective focus, dark background, red light",
+      "tags": "microphone, condenser microphone, audio recording, sound recording, recording studio, podcast, broadcasting, voice, speech, music production, audio equipment, shock mount, studio microphone, headphones, close-up, technology, professional, selective focus, dark background, red light",
+      "type": "film",
+      "duration_meta": 5,
+      "file_url": "https://cdn.pixabay.com/video/2022/08/19/128393-741176964_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "speech",
+      "stage": "S4",
+      "duration_actual": 5.93
     }
   ]
 }
