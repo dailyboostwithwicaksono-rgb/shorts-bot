@@ -3286,6 +3286,25 @@
       "keyword": "journey",
       "stage": "S1",
       "duration_actual": 24.49
+    },
+    {
+      "id": 204006,
+      "url": "https://pixabay.com/videos/id-204006/",
+      "pageURL": "https://pixabay.com/videos/id-204006/",
+      "photographer": "D-GM",
+      "user": "D-GM",
+      "description": "sky, clouds, fluffy, sunset, golden hour, sunrise, nature, travel, horizon, atmosphere, cloudscape, dawn, dusk, serene, tranquil, light, sunlight, warmth, peaceful, scenic",
+      "tags": "sky, clouds, fluffy, sunset, golden hour, sunrise, nature, travel, horizon, atmosphere, cloudscape, dawn, dusk, serene, tranquil, light, sunlight, warmth, peaceful, scenic",
+      "type": "film",
+      "duration_meta": 20,
+      "file_url": "https://cdn.pixabay.com/video/2024/03/13/204006-923133925_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "sunlight",
+      "stage": "S1",
+      "duration_actual": 20.245
     }
   ]
 }
