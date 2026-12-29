@@ -3305,6 +3305,25 @@
       "keyword": "sunlight",
       "stage": "S1",
       "duration_actual": 20.245
+    },
+    {
+      "id": 141223,
+      "url": "https://pixabay.com/videos/id-141223/",
+      "pageURL": "https://pixabay.com/videos/id-141223/",
+      "photographer": "blackmarketmusic",
+      "user": "blackmarketmusic",
+      "description": "monument, statue, Kyiv, Ukraine, park, aerial-view, drone, architecture, landmark, plaza, stone, pathway, leafless-tree, overcast, historic, urban, geometric, outdoor, top-down, late-autumn",
+      "tags": "monument, statue, Kyiv, Ukraine, park, aerial-view, drone, architecture, landmark, plaza, stone, pathway, leafless-tree, overcast, historic, urban, geometric, outdoor, top-down, late-autumn",
+      "type": "film",
+      "duration_meta": 21,
+      "file_url": "https://cdn.pixabay.com/video/2022/12/01/141223-777517766_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "late",
+      "stage": "S1",
+      "duration_actual": 21.845
     }
   ]
 }
