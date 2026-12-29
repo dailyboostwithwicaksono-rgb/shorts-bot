@@ -3267,6 +3267,25 @@
       "keyword": "silhouette",
       "stage": "S1",
       "duration_actual": 32.366
+    },
+    {
+      "id": 170300,
+      "url": "https://pixabay.com/videos/id-170300/",
+      "pageURL": "https://pixabay.com/videos/id-170300/",
+      "photographer": "Matthias_Groeneveld",
+      "user": "Matthias_Groeneveld",
+      "description": "helicopter, military, flight, aerial, sky, clouds, aviation, transport, aircraft, flying, rotorcraft, defense, outdoors, daytime, silhouette, airforce, vehicle, airborne, motion, journey",
+      "tags": "helicopter, military, flight, aerial, sky, clouds, aviation, transport, aircraft, flying, rotorcraft, defense, outdoors, daytime, silhouette, airforce, vehicle, airborne, motion, journey",
+      "type": "film",
+      "duration_meta": 24,
+      "file_url": "https://cdn.pixabay.com/video/2023/07/06/170300-843059179_large.mp4",
+      "file_label": "large",
+      "width": 4096,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "journey",
+      "stage": "S1",
+      "duration_actual": 24.49
     }
   ]
 }
