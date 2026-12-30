@@ -3324,6 +3324,25 @@
       "keyword": "late",
       "stage": "S1",
       "duration_actual": 21.845
+    },
+    {
+      "id": 317740,
+      "url": "https://pixabay.com/videos/id-317740/",
+      "pageURL": "https://pixabay.com/videos/id-317740/",
+      "photographer": "jullianworkout",
+      "user": "jullianworkout",
+      "description": "cinematic, gym, workout, fitness, dumbbells, athlete, strength, power, muscles, exercise, training, motivation, sports, indoor, focus, dedication, health, endurance, sweat, discipline",
+      "tags": "cinematic, gym, workout, fitness, dumbbells, athlete, strength, power, muscles, exercise, training, motivation, sports, indoor, focus, dedication, health, endurance, sweat, discipline",
+      "type": "film",
+      "duration_meta": 17,
+      "file_url": "https://cdn.pixabay.com/video/2025/11/24/317740_large.mp4",
+      "file_label": "large",
+      "width": 1440,
+      "height": 2560,
+      "source": "pixabay",
+      "keyword": "discipline",
+      "stage": "S1",
+      "duration_actual": 17.08
     }
   ]
 }
