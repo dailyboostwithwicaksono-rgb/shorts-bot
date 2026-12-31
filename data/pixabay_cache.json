@@ -3362,6 +3362,25 @@
       "keyword": "growth",
       "stage": "S1",
       "duration_actual": 26.167
+    },
+    {
+      "id": 206779,
+      "url": "https://pixabay.com/videos/id-206779/",
+      "pageURL": "https://pixabay.com/videos/id-206779/",
+      "photographer": "stevediaz",
+      "user": "stevediaz",
+      "description": "group, students, classmates, school, outdoor, learning, laptop, teacher, discussion, park, casual, education, study, trees, grass, nature, collaboration, notebooks, diverse, interaction",
+      "tags": "group, students, classmates, school, outdoor, learning, laptop, teacher, discussion, park, casual, education, study, trees, grass, nature, collaboration, notebooks, diverse, interaction",
+      "type": "film",
+      "duration_meta": 17,
+      "file_url": "https://cdn.pixabay.com/video/2024/04/03/206779_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "education",
+      "stage": "S1",
+      "duration_actual": 17.12
     }
   ]
 }
