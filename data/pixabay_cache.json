@@ -3381,6 +3381,25 @@
       "keyword": "education",
       "stage": "S1",
       "duration_actual": 17.12
+    },
+    {
+      "id": 140111,
+      "url": "https://pixabay.com/videos/id-140111/",
+      "pageURL": "https://pixabay.com/videos/id-140111/",
+      "photographer": "Natures_Embrace",
+      "user": "Natures_Embrace",
+      "description": "sea, ocean, seagulls, birds, sunset, dusk, beach, paradise, flight, nature, sky, horizon, sunlight, reflection, serene, coastline, sundance, wildlife, freedom, tranquil",
+      "tags": "sea, ocean, seagulls, birds, sunset, dusk, beach, paradise, flight, nature, sky, horizon, sunlight, reflection, serene, coastline, sundance, wildlife, freedom, tranquil",
+      "type": "film",
+      "duration_meta": 20,
+      "file_url": "https://cdn.pixabay.com/video/2022/11/22/140111-774507949_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "political freedom",
+      "stage": "S1",
+      "duration_actual": 20.053
     }
   ]
 }
