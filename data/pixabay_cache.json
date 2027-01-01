@@ -3400,6 +3400,25 @@
       "keyword": "political freedom",
       "stage": "S1",
       "duration_actual": 20.053
+    },
+    {
+      "id": 335040,
+      "url": "https://pixabay.com/videos/id-335040/",
+      "pageURL": "https://pixabay.com/videos/id-335040/",
+      "photographer": "Kamen_A",
+      "user": "Kamen_A",
+      "description": "drone, nature, landscape, forest, aerial, mountain, summer, travel, trees, pine, evergreen, woods, green, scenic, outdoor, wilderness, exploration, freedom, vista, cinematic",
+      "tags": "drone, nature, landscape, forest, aerial, mountain, summer, travel, trees, pine, evergreen, woods, green, scenic, outdoor, wilderness, exploration, freedom, vista, cinematic",
+      "type": "film",
+      "duration_meta": 27,
+      "file_url": "https://cdn.pixabay.com/video/2026/02/17/335040_large.mp4",
+      "file_label": "large",
+      "width": 3840,
+      "height": 2160,
+      "source": "pixabay",
+      "keyword": "freedom",
+      "stage": "S1",
+      "duration_actual": 27.402
     }
   ]
 }
