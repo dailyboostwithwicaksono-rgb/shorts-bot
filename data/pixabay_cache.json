@@ -3457,6 +3457,25 @@
       "keyword": "leadership quote",
       "stage": "S1",
       "duration_actual": 35.042
+    },
+    {
+      "id": 258451,
+      "url": "https://pixabay.com/videos/id-258451/",
+      "pageURL": "https://pixabay.com/videos/id-258451/",
+      "photographer": "u_v4fks3fcnx",
+      "user": "u_v4fks3fcnx",
+      "description": "lion, lioness, felines, mammals, courage, force, nature",
+      "tags": "lion, lioness, felines, mammals, courage, force, nature",
+      "type": "film",
+      "duration_meta": 14,
+      "file_url": "https://cdn.pixabay.com/video/2025/02/15/258451_large.mp4",
+      "file_label": "large",
+      "width": 1080,
+      "height": 1920,
+      "source": "pixabay",
+      "keyword": "courageous",
+      "stage": "S1",
+      "duration_actual": 14.7
     }
   ]
 }
